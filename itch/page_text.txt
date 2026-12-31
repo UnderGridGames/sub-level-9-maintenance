@@ -1,0 +1,69 @@
+TITLE
+SUB-LEVEL 9: MAINTENANCE
+
+SHORT DESCRIPTION (the one-line field)
+One night of temp work under the city, November 1984. Shut three valves. Keep the noise down.
+
+CLASSIFICATION   Games
+KIND OF PROJECT  Downloadable
+PLATFORM         Windows
+GENRE            Survival
+TAGS             horror, psx, low-poly, first-person, survival-horror, vhs, retro, 1980s, stealth, singleplayer
+
+
+DESCRIPTION (paste everything below this line)
+------------------------------------------------------------
+
+NOVEMBER 14, 1984. 2:14 AM.
+
+The Water Department needs three valves shut before morning. It pays cash. They give you a hand-crank headlamp, a radio, three loose bolts and a floor plan.
+
+The last three temps didn't show up, so the job is yours.
+
+
+THE JOB
+
+- Three flooded floors under the city, one red valve on each. Find it, shut it, get back to the elevator.
+- Your headlamp runs down. Winding it is loud. So is running. So is the radio.
+- Dispatch will check in on you. They like to know where you are.
+- The tunnels are laid out differently every shift.
+
+You can't fight. You can listen, put your lamp out, and keep still.
+
+
+BEFORE YOU GO DOWN
+
+- Play with headphones, in the dark.
+- Optional: play with a microphone. The game asks before your first shift. If you say yes, hold V and talk to Dispatch. They answer what you actually say (in English): ask the way, ask what's down there, ask to go home. The thing down there can hear you too. Your voice is understood on your own computer. The last few things you said are kept in memory while the game runs, so it can use them. Nothing is saved to disk or sent anywhere.
+
+
+CONTROLS
+
+WASD - move
+Mouse - look
+Shift - run
+C or Ctrl - crouch
+Hold R - wind the headlamp
+F - lamp on / off
+E - use, read, pick up (hold to turn a valve)
+Hold V - answer the radio (with a microphone: talk to them)
+Q - throw a bolt
+Left click - throw what you're holding
+M - floor plan
+Esc - pause
+F11 - fullscreen
+
+
+CONTENT WARNING
+
+Jump scares, body horror, sudden loud noises, darkness, flashing lights and screen distortion.
+
+
+HOW TO INSTALL
+
+Download the zip, extract the whole folder, run SubLevel9.exe. Loading takes a few seconds each time while the game builds its sound.
+Windows may say it doesn't recognize the app, because it isn't signed. Choose "More info", then "Run anyway".
+
+No sound? Press O on the title or pause screen. The game restarts using another Windows sound output.
+
+Needs 64-bit Windows 10 or 11 and a graphics card with OpenGL 3 support.
